@@ -36,6 +36,12 @@ This is your start screen:
 
 **Ready to start!**
 
+To run a training (assuming you have matching images and labels on the /data/ folder):
+``PreprocessTrainingData.py /data/images /data/labels/ /data/augmented``
+
+``runtraining.sh --numiterations 50000 /data/augmented /data/trainednet``
+
+
 Once you are done processing. Leave the container.
 ``exit``
 
