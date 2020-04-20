@@ -4,10 +4,10 @@ runprediction.sh
 ``runpreditcion.sh trainoutdir imagesdir predictoutdir``
 
 
-## Output:
-``ls``
+## Output directory:
+``ls $predictoutdir``
 
-`` **1fm  3fm  5fm**  DONE  **augimages**  de_augmentation_info.json  **enhanced  ensembled  logs  overlay**  package_processing_info.txt  predict.config  readme.txt``
+**1fm  3fm  5fm**  DONE  **augimages**  de_augmentation_info.json  **enhanced  ensembled  logs  overlay**  package_processing_info.txt  predict.config  readme.txt
 
 
 ### Content
