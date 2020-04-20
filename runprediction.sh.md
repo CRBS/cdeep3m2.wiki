@@ -12,20 +12,20 @@ runprediction.sh
 
 ### Content
 
-*enhanced:* Autoenhanced images in CDeep3M2
+**enhanced:** Autoenhanced images in CDeep3M2
 
-*ensembled:* ensemble of predictions (normally of 1fm, 3fm and 5fm)
+**ensembled:** ensemble of predictions (normally of 1fm, 3fm and 5fm)
 
-*overlay:* Predictions overlayed on top of the enhanced images
+**overlay:** Predictions overlayed on top of the enhanced images
 
 ### Additional Settings:
 **Models:**
 --models 1fm,3fm,5fm
 
-**Augspeed**
+**Augspeed:**
 --augspeed 1 (options are: 1, 2, 4 or 10)
 
-**Denoising**
+**Denoising:**
 
 If you wish to turn of denoising e.g. in order to use models trained with CDeep3M 1.X, set this value to 0 in runprediction.sh: 
 
