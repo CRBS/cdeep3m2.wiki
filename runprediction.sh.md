@@ -32,4 +32,6 @@ runprediction.sh performs the segmentation using a trained model.
 
 If you wish to turn of denoising e.g. in order to use models trained with CDeep3M 1.X, set this value to 0 in runprediction.sh:  --denoise 0
 
-Example: ``runprediction.sh --denoise 0 trainoutdir imagesdir predictoutdir``
+Examples: ``runprediction.sh --denoise -1 trainoutdir imagesdir predictoutdir``
+
+``runprediction.sh --denoise 0 trainoutdir imagesdir predictoutdir``
