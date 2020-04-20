@@ -4,4 +4,4 @@
 
 * [Prediction: image segmentation](https://github.com/CRBS/cdeep3m2/wiki/runprediction.sh)
 
-* Transfer Learning: adapt a pre-trained model to a new dataset or different object
+* [Transfer Learning: adapt a pre-trained model to a new dataset or different]object(https://github.com/CRBS/cdeep3m2/wiki/Transfer-Learning)
