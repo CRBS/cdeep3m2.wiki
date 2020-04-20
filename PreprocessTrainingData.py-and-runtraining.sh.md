@@ -1,6 +1,6 @@
 ## Task:
 
-Main scripts to generate a trained model
+Two main scripts to generate a trained model
 
 ## Scripts:
 
