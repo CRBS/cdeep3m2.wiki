@@ -46,6 +46,8 @@ This is your start screen:
 
 ``runprediction.sh /data/my_trained_model /data/my_images /data/predictout``
 
+[Further explanations regarding runprediction.sh](https://github.com/CRBS/cdeep3m2/wiki/runprediction.sh)
+
 Once you are done processing. Leave the container.
 ``exit``
 
