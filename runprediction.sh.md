@@ -11,9 +11,12 @@ runprediction.sh
 
 
 ### Content
-enhanced: Autoenhanced images in CDeep3M2
-ensembled: ensemble of predictions (normally of 1fm, 3fm and 5fm)
-overlay: Predictions overlayed on top of the enhanced images
+
+*enhanced:* Autoenhanced images in CDeep3M2
+
+*ensembled:* ensemble of predictions (normally of 1fm, 3fm and 5fm)
+
+*overlay:* Predictions overlayed on top of the enhanced images
 
 ### Additional Settings:
 
