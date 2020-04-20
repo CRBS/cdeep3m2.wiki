@@ -1,7 +1,9 @@
-runprediction.sh performs the segmentation using a trained model.
+## Task:
+
+Main script to segment images using a trained model
 
 ## Input arguments:
-* a folder with a trained model (see [CDeep3M modelzoo] for pre-trained models or here how to train a model)
+* a folder with a trained model (see [CDeep3M modelzoo](https://cdeep3m.crbs.ucsd.edu/home/pre_trained_models) for pre-trained models or here how to train a model)
 * a folder with images (sequential .png or .tif files with same x/y dimensions)
 * the folder where to write the output
 
