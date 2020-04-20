@@ -1,11 +1,16 @@
-runprediction.sh
+runprediction.sh performs the segmentation using a trained model.
+
+## Input arguments:
+* a folder with a trained model (see [CDeep3M modelzoo] for pre-trained models or here how to train a model)
+* a folder with images (sequential .png or .tif files with same x/y dimensions)
+* the folder where to write the output
 
 ## Example Command:
-``runpreditcion.sh trainoutdir imagesdir predictoutdir``
+``runpreditcion.sh trained_net_dir images_dir predict_outdir``
 
 
 ## Output directory:
-``ls $predictoutdir``
+``ls $predict_outdir``
 
 **1fm  3fm  5fm**  DONE  **augimages**  de_augmentation_info.json  **enhanced  ensembled  logs  overlay**  package_processing_info.txt  predict.config  readme.txt
 
