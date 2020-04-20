@@ -16,10 +16,15 @@ ensembled: ensemble of predictions (normally of 1fm, 3fm and 5fm)
 overlay: Predictions overlayed on top of the enhanced images
 
 ### Additional Settings:
+
 --models 1fm,3fm,5fm
+
 --augspeed 1 (options are: 1, 2, 4 or 10)
 
 If you wish to turn of denoising e.g. in order to use models trained with CDeep3M 1.X, set this value to 0 in runprediction.sh: 
+
 --denoise 0
+
 example:
+
 ``runprediction.sh --denoise 0 trainoutdir imagesdir predictoutdir``
