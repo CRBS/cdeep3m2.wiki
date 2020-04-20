@@ -9,8 +9,6 @@ singularity shell --nv cdeep3m-docker.simg
 
 4. Start processing
 
- Download image: 
-wget https://cildata.crbs.ucsd.edu/media/images/50669/CA3so-Astrocyte.mrc
 
 Example: 
 
