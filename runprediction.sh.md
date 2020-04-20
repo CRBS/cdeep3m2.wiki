@@ -19,10 +19,13 @@ runprediction.sh
 *overlay:* Predictions overlayed on top of the enhanced images
 
 ### Additional Settings:
-
+**Models:**
 --models 1fm,3fm,5fm
 
+**Augspeed**
 --augspeed 1 (options are: 1, 2, 4 or 10)
+
+**Denoising**
 
 If you wish to turn of denoising e.g. in order to use models trained with CDeep3M 1.X, set this value to 0 in runprediction.sh: 
 
