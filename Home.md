@@ -4,6 +4,6 @@
 
 * [Prediction: image segmentation](https://github.com/CRBS/cdeep3m2/wiki/runprediction.sh)
 
-Either using a pre-trained model from the modelzoo or your own model generated during training.
-
 * [Transfer Learning: adapt a pre-trained model to a new dataset or different object](https://github.com/CRBS/cdeep3m2/wiki/Transfer-Learning)
+
+For prediction and transfer learning you can use either a [pre-trained model from the modelzoo](https://cdeep3m.crbs.ucsd.edu/home/pre_trained_models) or your own model generated during training.
