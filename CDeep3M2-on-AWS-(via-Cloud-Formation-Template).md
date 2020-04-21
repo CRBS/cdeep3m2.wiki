@@ -36,7 +36,7 @@ This page describes steps to run CDeep3M2 via an [AWS][aws] [EC2][ec2] instance 
 
 ## Step 2 Create Stack - Select Template
 
-Clicking the **Launch Stack** icon above will open a new window in the browser as seen below. 
+Clicking the **Launch Stack** icon above will open a new window in the browser.
 
 Click the **Next** button
 
@@ -45,7 +45,7 @@ After clicking **Next** a page similiar to the one below will be displayed.
 
 This page lets one configure details about the [CloudFormation][cloudformation] stack. Information about the fields are below this figure. 
 
-When satisfied with configuration click **Next** circled in red.
+When satisfied with configuration click **Next**
 
 ## Stack Name
 
@@ -56,7 +56,7 @@ When satisfied with configuration click **Next** circled in red.
 
 ## GPU disksize field
 
- * This field sets the size of the disk on the GPU [EC2][ec2] instance to spin up. The default is **100** gigabytes. 
+ * This field sets the size of the disk on the GPU [EC2][ec2] instance to spin up. The default is **100** gigabytes. The size should be at least 5-6 times the size of the data to be processed (calculated from .png files)
 
 ## GPU instance type
 
