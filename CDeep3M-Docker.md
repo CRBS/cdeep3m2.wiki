@@ -36,12 +36,12 @@ This is your start screen:
 
 ## Ready to start!
 
-***To run a training (assuming you have matching images and labels in /data/):***
+***To run a training (assuming you have matching images and labels in /imagefolder and /labelfolder):***
 
-``PreprocessTrainingData.py /imagefolder /labelfolder/ /augmented``
+``PreprocessTrainingData.py /imagefolder /labelfolder /augmented``
 ``runtraining.sh --numiterations 50000 /augmented /trainednet``
 
-***Running with Demodata:***
+***Running a quick demo with demo data:***
 
 ``PreprocessTrainingData.py /home/cdeep3m/mito_testsample/training/images/ /home/cdeep3m/mito_testsample/training/labels/ /home/cdeep3m/mito_testsample/mito_test_augmented``
 
