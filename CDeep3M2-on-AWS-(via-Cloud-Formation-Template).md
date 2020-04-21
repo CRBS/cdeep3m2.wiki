@@ -41,9 +41,8 @@ Clicking the **Launch Stack** icon above will open a new window in the browser.
 Click the **Next** button
 
 ## Step 3 Create Stack - Specify Details
-After clicking **Next** a page similiar to the one below will be displayed. 
 
-This page lets one configure details about the [CloudFormation][cloudformation] stack. Information about the fields are below this figure. 
+This page lets one configure details about the [CloudFormation][cloudformation] stack. Information about the fields are below. 
 
 When satisfied with configuration click **Next**
 
@@ -62,7 +61,6 @@ When satisfied with configuration click **Next**
 
  * Defines, via dropdown, type of [EC2][ec2] instance to spin up. [p3][p3] instances are faster, but more expensive than [g4][g4] instances. See [Pricing][pricing] for current prices.
 
-
 ## Keypair field
 
  * Sets [ssh][ssh] [Keypair][ec2keypair] to add to the GPU [EC2][ec2] instance that will be spun up. This field is a dropdown listing [Keypairs][ec2keypair] already setup with [AWS][aws] account. This must be set otherwise it will **NOT** be possible to [ssh][ssh] into the gpu machine. [Click here for more information on AWS EC2 Keypairs][ec2keypair]
@@ -79,7 +77,7 @@ This next page offers more configuration options, but these can be skipped. Just
 
 ## Step 5 Create Stack - Review
 
-This next page (as shown below in figure) lets one review the configuration of the stack to be created. If satisfied click **Create**
+This next page lets one review the configuration of the stack to be created. If satisfied click **Create**
 
 ## Step 6 CloudFormation Console
 
