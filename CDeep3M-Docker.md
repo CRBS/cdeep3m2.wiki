@@ -34,17 +34,22 @@ This is your start screen:
 
 ``root@*******: /home/cdeep3m# ``
 
-**Ready to start!**
+## Ready to start!
 
 ***To run a training (assuming you have matching images and labels in /data/):***
 
-``PreprocessTrainingData.py /data/images /data/labels/ /data/augmented``
+``PreprocessTrainingData.py /imagefolder /labelfolder/ /augmented``
+``runtraining.sh --numiterations 50000 /augmented /trainednet``
 
-``runtraining.sh --numiterations 50000 /data/augmented /data/trainednet``
+***Running with Demodata:***
+
+``PreprocessTrainingData.py /home/cdeep3m/mito_testsample/training/images/ /home/cdeep3m/mito_testsample/training/labels/ /home/cdeep3m/mito_testsample/mito_test_augmented``
+
+``runtraining.sh --numiterations 50 --snapshot_interval 10 /home/cdeep3m/mito_testsample/mito_test_augmented /home/cdeep3m/mito_testsample/demo_trained``
 
 ***To run a prediction:***
 
-``runprediction.sh /data/my_trained_model /data/my_images /data/predictout``
+``runprediction.sh /trainednet /my_images /predictout``
 
 [Further explanations regarding runprediction.sh](https://github.com/CRBS/cdeep3m2/wiki/runprediction.sh)
 
