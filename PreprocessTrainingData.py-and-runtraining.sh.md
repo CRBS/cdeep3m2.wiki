@@ -38,7 +38,7 @@ Example: ``PreprocessTrainingData.py /images /labels/ -1 3 /augmented``
 This means secondary augmentation = -1, which is a standard denoising built into CDeep3M2
 tertiary augmentation = 3, which means moderate resizing operations are performed.
 
-## Training with more than one datasets:
+## Training with more than one dataset:
 
 To use multiple training datasets, pass the folders sequentially into PreprocessTrainingData.py, and the last argument is the output path for the augmented dataset.
 
