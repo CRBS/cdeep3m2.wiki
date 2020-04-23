@@ -24,29 +24,6 @@ Performs the actual training (~1h per 1000 iterations of each model on a modern 
 * the with the augmented data (from PreprocessTrainingData.py)
 * output folder where the trained model is written
 
-
-## Example Command:
-``runpreditcion.sh trained_net_dir images_dir predict_outdir``
-
-
-## Output directory:
-``ls /data/trainednet``
-
-**1fm  3fm  5fm**  VERSION  parallel.jobs  readme.txt  train_file.txt  valid_file.txt
-
-``ls /data/trainednet/1fm``
-deploy.prototxt  label_class_selection.prototxt  *log*  solver.prototxt  train_val.prototxt  *trainedmodel*
-
-### Content
-
-**trainedmodel** 1fm_classifer_iter_60000.caffemodel  1fm_classifer_iter_60000.solverstate
-
-Snapshots of the trained model, to perform predictions and to continue training from this solverstate.
-
-**log** accuracy.pdf  loss.pdf  out.log  out.log.test  out.log.train
-
-Log files tracking the loss and accuracy. accuracy.pdf and loss.pdf are plots created with PlotValidation.py to track the performance over time.
-
 ### Optional Settings:
 
 **Augmentations:** 
@@ -79,3 +56,21 @@ This will use the settings (secondary: -1 and tertiary: 0) augmentations for ima
 
 After the preprocessing the runprediction.sh is used (as normally) directly on the augmented folder.
 ``runtraining.sh --numiterations 50000 /augmented /trainednet``
+
+## Output directory:
+``ls /trainednet``
+
+**1fm  3fm  5fm**  VERSION  parallel.jobs  readme.txt  train_file.txt  valid_file.txt
+
+``ls /trainednet/1fm``
+deploy.prototxt  label_class_selection.prototxt  *log*  solver.prototxt  train_val.prototxt  *trainedmodel*
+
+### Content
+
+**trainedmodel** 1fm_classifer_iter_60000.caffemodel  1fm_classifer_iter_60000.solverstate
+
+Snapshots (usually every 2000 iterations) of the trained model, to perform predictions and to continue training from this solverstate.
+
+**log** accuracy.pdf  loss.pdf  out.log  out.log.test  out.log.train
+
+Log files tracking the loss and accuracy over the training iterations. To generate accuracy.pdf and loss.pdf, run PlotValidation.py with the log folder as input argument
