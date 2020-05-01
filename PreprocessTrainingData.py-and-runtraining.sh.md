@@ -15,8 +15,8 @@ Performs the actual training (~1h per 1000 iterations of each model on a modern 
 ## Input arguments:
 
 **PreprocessTrainingData.py**
-* a folder with sequential training images (.png or .tif files)
-* a folder with corresponding labels (binary images with zeros for background and 1 for object labels)
+* a folder with sequential training images (.png or .tif files; they can be 8-bit or 16-bit)
+* a folder with corresponding labels (8-bit images with zeros for background and 1 for object labels)
 * the folder where to write the augmented data
 
 **runtraining.sh**
